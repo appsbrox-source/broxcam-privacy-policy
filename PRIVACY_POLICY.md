@@ -282,7 +282,7 @@ If you are a California resident, you have:
 ### 6.4 Exercising Your Rights
 
 To exercise your privacy rights:
-- Contact us at: [Your Email Address]
+- Contact us at: appsbrox@gmail.com
 - Specify which right(s) you wish to exercise
 - Provide necessary identification information
 - We will respond within 30 days (or as required by applicable law)
@@ -302,7 +302,7 @@ If you are under 13 (or the applicable age), please do not use this app without 
 ### 7.3 Parents and Guardians
 
 If you believe your child has provided personal information without your consent:
-- Contact us immediately at: [Your Email Address]
+- Contact us immediately at: appsbrox@gmail.com
 - We will promptly delete such information
 - You can review and manage your child's use of the app
 
@@ -351,8 +351,8 @@ When we make changes:
 - We will update the "Last Updated" date at the top
 - Material changes will be notified through:
   - In-app notification
-  - Pop-up alert when you open the app
-  - Email (if you've provided one)
+ 
+  
 
 ### 9.3 Your Acceptance
 
@@ -365,9 +365,9 @@ Continued use of BroxCam after changes constitutes acceptance of the updated Pri
 If you have any questions, concerns, or requests regarding this Privacy Policy or your personal information:
 
 **Contact Information:**
-- **Email**: [Your Email Address]
-- **Address**: [Your Physical Address]
-- **GitHub Issues**: https://github.com/[YourUsername]/BroxCam/issues
+- **Email**: appsbrox@gmail.com
+
+- **GitHub Issues**: https://github.com/appsbrox-source/broxcam-privacy-policy/blob/main/PRIVACY_POLICY.md
 
 **Response Time:**
 We will respond to your inquiry within:
@@ -421,5 +421,6 @@ We are committed to protecting your privacy while providing you with an excellen
 ---
 
 *This Privacy Policy is governed by the laws applicable in your jurisdiction. If any provision is found invalid, the remaining provisions remain in effect.*
+
 
 *© 2025 BroxCam. All rights reserved.*
